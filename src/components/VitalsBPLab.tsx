@@ -384,44 +384,38 @@ export function VitalsBPLab({ liveSbp, liveDbp, liveHr }: VitalsBPLabProps) {
                 <p className="mt-0.5 text-xs text-slate-600">{korotkoffPhase.sound}</p>
               </div>
 
-              <svg viewBox="0 0 240 90" className="my-2 w-full rounded-lg bg-slate-50 border border-slate-100">
-                {/* Cuff compression blocks top/bottom */}
-                <rect
-                  x="72"
-                  y="4"
-                  width="96"
-                  height={28 - korotkoffPhase.openRatio * 18}
-                  rx="4"
-                  fill="#1D63ED"
-                  opacity="0.28"
+              <div className="relative my-2 h-28 w-full overflow-hidden rounded-lg border border-slate-200 bg-slate-900">
+                <img
+                  src="/src/assets/images/atlas_arm_bp_pulse_1796641452370.jpg"
+                  alt="3D anatomical view of blood pressure cuff over the brachial artery and antecubital fossa"
+                  referrerPolicy="no-referrer"
+                  className="h-full w-full scale-110 object-cover object-[42%_54%]"
                 />
-                <rect
-                  x="72"
-                  y={86 - (28 - korotkoffPhase.openRatio * 18)}
-                  width="96"
-                  height={28 - korotkoffPhase.openRatio * 18}
-                  rx="4"
-                  fill="#1D63ED"
-                  opacity="0.28"
-                />
-                {/* Brachial Artery Lumen */}
-                <path
-                  d={`M 10 30 L 72 30 Q 120 ${44 - korotkoffPhase.openRatio * 14} 168 30 L 230 30 L 230 60 L 168 60 Q 120 ${46 + korotkoffPhase.openRatio * 14} 72 60 L 10 60 Z`}
-                  fill="#FCA5A5"
-                  stroke="#DC2626"
-                  strokeWidth="2"
-                />
-                {/* Turbulent jet lines when Korotkoff active */}
-                {korotkoffActive && (
-                  <path
-                    d="M 135 45 Q 155 37 175 45 T 215 45"
-                    fill="none"
-                    stroke="#991B1B"
-                    strokeWidth="2"
-                    strokeDasharray="4 3"
-                  />
-                )}
-              </svg>
+                <div className="pointer-events-none absolute inset-0 bg-slate-950/25" />
+                {/* Live cuff compression gauge & arterial pulse marker */}
+                <div className="absolute inset-x-2 bottom-2 flex items-center justify-between gap-2 rounded-md bg-slate-950/80 px-2.5 py-1 text-[10px] text-white backdrop-blur-xs">
+                  <span className="font-medium">
+                    Lumen Open: {Math.round(korotkoffPhase.openRatio * 100)}%
+                  </span>
+                  <span
+                    className={`font-mono font-semibold ${
+                      korotkoffActive
+                        ? pulseFlash
+                          ? 'text-amber-300'
+                          : 'text-sky-300'
+                        : cuffPressure > activeCase.sbp
+                          ? 'text-rose-300'
+                          : 'text-emerald-300'
+                    }`}
+                  >
+                    {korotkoffActive
+                      ? 'Korotkoff Flow Active'
+                      : cuffPressure > activeCase.sbp
+                        ? 'Occluded (0% Flow)'
+                        : 'Laminar Silent Flow'}
+                  </span>
+                </div>
+              </div>
 
               <p className="text-[11px] text-slate-500">{activeCase.context}</p>
             </div>

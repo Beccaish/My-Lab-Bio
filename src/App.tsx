@@ -17,6 +17,7 @@ import { VitalsBPLab } from './components/VitalsBPLab';
 import { PhysiologyLab } from './components/PhysiologyLab';
 import { ImagingGallery } from './components/ImagingGallery';
 import { CaseChallenges } from './components/CaseChallenges';
+import { OrganLabModal } from './components/OrganLabModal';
 
 type AppTab = 'explorer' | 'vitals' | 'physiology' | 'imaging' | 'challenges';
 
@@ -44,6 +45,7 @@ export default function App() {
   const [selectedOrgan, setSelectedOrgan] = useState<OrganId>('heart');
   const [activeLayer, setActiveLayer] = useState<AnatomyLayer>('organs');
   const [isDeepDive, setIsDeepDive] = useState<boolean>(false);
+  const [labModalOpen, setLabModalOpen] = useState<boolean>(false);
   const [imagingTargetId, setImagingTargetId] = useState<string | undefined>(undefined);
   const [recordedVitals, setRecordedVitals] = useState<RecordedVitalEntry[]>([
     {
@@ -440,7 +442,12 @@ export default function App() {
                   onChangeLayer={handleChangeLayer}
                   isDeepDive={isDeepDive}
                   onResetOverview={() => setIsDeepDive(false)}
+                  onOpenLabModal={(id) => {
+                    if (id) handleSelectOrgan(id, { deepDive: true });
+                    setLabModalOpen(true);
+                  }}
                   vitals={vitals}
+                  scenarioId={scenarioId}
                   statusType={scenario.statusType}
                 />
               </div>
@@ -482,6 +489,7 @@ export default function App() {
                 isDeepDive={isDeepDive}
                 onSelectOrgan={handleSelectOrgan}
                 onResetOverview={() => setIsDeepDive(false)}
+                onOpenLabModal={() => setLabModalOpen(true)}
                 onOpenBPLab={() => setActiveTab('vitals')}
                 onOpenPhysiologyLab={() => setActiveTab('physiology')}
                 onOpenImagingPlate={openLinkedImaging}
@@ -506,6 +514,17 @@ export default function App() {
 
         {activeTab === 'challenges' && <CaseChallenges />}
       </main>
+
+      {labModalOpen && (
+        <OrganLabModal
+          organId={selectedOrgan}
+          vitals={vitals}
+          onClose={() => setLabModalOpen(false)}
+          onSelectOrgan={(id) => handleSelectOrgan(id, { deepDive: true })}
+          onOpenImaging={openLinkedImaging}
+          onOpenBPLab={() => setActiveTab('vitals')}
+        />
+      )}
 
       {/* Quiet Educational Footer */}
       <footer className="mt-8 border-t border-slate-200 bg-white px-6 py-4">
