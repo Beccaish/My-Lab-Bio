@@ -386,7 +386,7 @@ export function VitalsBPLab({ liveSbp, liveDbp, liveHr }: VitalsBPLabProps) {
 
               <div className="relative my-2 h-28 w-full overflow-hidden rounded-lg border border-slate-200 bg-slate-900">
                 <img
-                  src="/src/assets/images/atlas_arm_bp_pulse_1796641452370.jpg"
+                  src="./src/assets/images/atlas_arm_bp_pulse_1796641452370.jpg"
                   alt="3D anatomical view of blood pressure cuff over the brachial artery and antecubital fossa"
                   referrerPolicy="no-referrer"
                   className="h-full w-full scale-110 object-cover object-[42%_54%]"

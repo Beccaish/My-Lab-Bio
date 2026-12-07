@@ -70,14 +70,14 @@ function clampPan(val: number, zoom: number): number {
 function getRegionalXray(organId: OrganId): { src: string; title: string; note: string } {
   if (organId.startsWith('brain-')) {
     return {
-      src: '/src/assets/images/imaging_skull_xray_1796640281648.jpg',
+      src: './src/assets/images/imaging_skull_xray_1796640281648.jpg',
       title: 'Lateral Skull & C-Spine X-Ray',
       note: 'Protective cranial vault, sinuses, jaw occlusion & C1–C4 neck alignment.',
     };
   }
   if (organId === 'brachial' || organId === 'muscle' || organId === 'carotid-radial') {
     return {
-      src: '/src/assets/images/imaging_arm_elbow_xray_1796640281157.jpg',
+      src: './src/assets/images/imaging_arm_elbow_xray_1796640281157.jpg',
       title: 'Upper Arm & Elbow X-Ray',
       note: 'Humerus, elbow hinge, ulna & radius supporting the brachial & radial arteries.',
     };
@@ -90,13 +90,13 @@ function getRegionalXray(organId: OrganId): { src: string; title: string; note: 
     organId === 'spleen'
   ) {
     return {
-      src: '/src/assets/images/imaging_abdomen_xray_1796640281569.jpg',
+      src: './src/assets/images/imaging_abdomen_xray_1796640281569.jpg',
       title: 'Abdominal KUB X-Ray',
       note: 'Lumbar spine L1–L5, lower ribs 10–12, psoas borders & retroperitoneal renal shadows.',
     };
   }
   return {
-    src: '/src/assets/images/imaging_chest_xray_1796639359040.jpg',
+    src: './src/assets/images/imaging_chest_xray_1796639359040.jpg',
     title: 'PA Chest X-Ray',
     note: 'Dark air-filled alveoli inside bright calcium ribs with cardiac silhouette left of midline.',
   };

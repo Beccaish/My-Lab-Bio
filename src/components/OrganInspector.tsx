@@ -641,7 +641,7 @@ export function OrganInspector({
                   <div className="relative flex h-24 w-full items-center justify-center overflow-hidden">
                     {!scanError ? (
                       <img
-                        src="/src/assets/images/microscopy_sarcomere_muscle_1796639361457.jpg"
+                        src="./src/assets/images/microscopy_sarcomere_muscle_1796639361457.jpg"
                         alt="Transmission electron micrograph of skeletal muscle sarcomeres showing Z-discs and actin-myosin filaments"
                         referrerPolicy="no-referrer"
                         onError={() => setScanError(true)}

@@ -42,49 +42,49 @@ export const LAYER_ASSETS: Record<
     id: 'organs',
     label: 'Organs',
     orientation: 'Anterior Cutaway',
-    src: '/src/assets/images/anatomy_organs_anterior_1796640118586.jpg',
+    src: './src/assets/images/anatomy_organs_anterior_1796640118586.jpg',
     aspect: '3/4',
   },
   muscular: {
     id: 'muscular',
     label: 'Muscles',
     orientation: 'Anterior Ecorché',
-    src: '/src/assets/images/anatomy_ecorche_torso_1796639357887.jpg',
+    src: './src/assets/images/anatomy_ecorche_torso_1796639357887.jpg',
     aspect: '3/4',
   },
   skeletal: {
     id: 'skeletal',
     label: 'Skeleton',
     orientation: 'Anterior Axial & Limb',
-    src: '/src/assets/images/anatomy_skeleton_anterior_1796640118322.jpg',
+    src: './src/assets/images/anatomy_skeleton_anterior_1796640118322.jpg',
     aspect: '3/4',
   },
   xray: {
     id: 'xray',
     label: 'X-Ray',
     orientation: 'Full Upper-Body Radiograph',
-    src: '/src/assets/images/imaging_fullbody_xray_1796640282105.jpg',
+    src: './src/assets/images/imaging_fullbody_xray_1796640282105.jpg',
     aspect: '3/4',
   },
   vascular: {
     id: 'vascular',
     label: 'Vascular & BP',
     orientation: 'Arteries, Veins & Nerves',
-    src: '/src/assets/images/anatomy_vascular_nervous_1796640119721.jpg',
+    src: './src/assets/images/anatomy_vascular_nervous_1796640119721.jpg',
     aspect: '3/4',
   },
   posterior: {
     id: 'posterior',
     label: 'Back (Kidneys)',
     orientation: 'Posterior View',
-    src: '/src/assets/images/anatomy_posterior_anatomy_1796640119681.jpg',
+    src: './src/assets/images/anatomy_posterior_anatomy_1796640119681.jpg',
     aspect: '3/4',
   },
   brain: {
     id: 'brain',
     label: 'Brain Lobes',
     orientation: 'Sagittal MRI Cross-Section',
-    src: '/src/assets/images/imaging_brain_mri_1796639359310.jpg',
+    src: './src/assets/images/imaging_brain_mri_1796639359310.jpg',
     aspect: '4/3',
   },
 };
@@ -505,7 +505,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Myelinated axons conduct impulses via saltatory conduction at up to 120 m/s.',
     },
     diagnosticImage: {
-      src: '/src/assets/images/imaging_brain_mri_1796639359310.jpg',
+      src: './src/assets/images/imaging_brain_mri_1796639359310.jpg',
       title: 'Sagittal T1-Weighted Brain MRI',
       modality: 'Magnetic Resonance Imaging',
       caption: 'Anterior frontal gyri sit directly behind the frontal bone above the orbits.',
@@ -579,7 +579,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Hands and lips occupy the largest area of the somatosensory cortex due to high receptor density.',
     },
     diagnosticImage: {
-      src: '/src/assets/images/imaging_brain_mri_1796639359310.jpg',
+      src: './src/assets/images/imaging_brain_mri_1796639359310.jpg',
       title: 'Sagittal T1-Weighted Brain MRI',
       modality: 'Magnetic Resonance Imaging',
       caption: 'Superior parietal cortex wraps over the crown posterior to the frontal lobe.',
@@ -659,7 +659,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Long-term potentiation (LTP) in the hippocampus strengthens synapses for memory storage.',
     },
     diagnosticImage: {
-      src: '/src/assets/images/imaging_brain_mri_1796639359310.jpg',
+      src: './src/assets/images/imaging_brain_mri_1796639359310.jpg',
       title: 'Sagittal T1-Weighted Brain MRI',
       modality: 'Magnetic Resonance Imaging',
       caption: 'Temporal lobe and deep limbic hippocampus sit inferior to the lateral sulcus.',
@@ -732,7 +732,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Explains why right visual field images are processed in the left occipital lobe.',
     },
     diagnosticImage: {
-      src: '/src/assets/images/imaging_brain_mri_1796639359310.jpg',
+      src: './src/assets/images/imaging_brain_mri_1796639359310.jpg',
       title: 'Sagittal T1-Weighted Brain MRI',
       modality: 'Magnetic Resonance Imaging',
       caption: 'Posterior occipital pole sits directly superior to the tentorium cerebelli.',
@@ -811,7 +811,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Unlike the cerebral cortex, cerebellar coordination controls the same (ipsilateral) side of the body.',
     },
     diagnosticImage: {
-      src: '/src/assets/images/imaging_brain_mri_1796639359310.jpg',
+      src: './src/assets/images/imaging_brain_mri_1796639359310.jpg',
       title: 'Sagittal T1-Weighted Brain MRI',
       modality: 'Magnetic Resonance Imaging',
       caption: 'Distinct leaf-like folia and branching arbor vitae visible inferior to the occipital lobe.',
@@ -890,7 +890,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Medullary chemoreceptors respond primarily to H⁺ ions formed from arterial CO₂.',
     },
     diagnosticImage: {
-      src: '/src/assets/images/imaging_brain_mri_1796639359310.jpg',
+      src: './src/assets/images/imaging_brain_mri_1796639359310.jpg',
       title: 'Sagittal T1-Weighted Brain MRI',
       modality: 'Magnetic Resonance Imaging',
       caption: 'Midbrain, bulging pons, and medulla transition cleanly into the cervical spinal cord.',
@@ -973,7 +973,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Normal resting CO is ~5.0 L/min (72 bpm × 70 mL); MAP ≥ 65 mmHg is needed to perfuse vital organs.',
     },
     diagnosticImage: {
-      src: '/src/assets/images/imaging_echocardiogram_1796639360743.jpg',
+      src: './src/assets/images/imaging_echocardiogram_1796639360743.jpg',
       title: 'Apical 4-Chamber Doppler Echocardiogram',
       modality: 'Color Doppler Ultrasound',
       caption: 'Shows ventricular chambers and directional blood flow across mitral/tricuspid valves.',
@@ -1055,7 +1055,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Normal FEV₁/FVC ratio is ≥ 0.75; obstructive asthma drops it below 0.70.',
     },
     diagnosticImage: {
-      src: '/src/assets/images/imaging_chest_xray_1796639359040.jpg',
+      src: './src/assets/images/imaging_chest_xray_1796639359040.jpg',
       title: 'Posteroanterior (PA) Chest Radiograph',
       modality: 'X-Ray Radiography',
       caption: 'Air-filled alveoli appear dark; dense clavicles, ribs, and heart silhouette appear bright.',
@@ -1129,7 +1129,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Liver failure causes ammonia buildup, affecting brain function (hepatic encephalopathy).',
     },
     diagnosticImage: {
-      src: '/src/assets/images/microscopy_alveoli_blood_1796639359996.jpg',
+      src: './src/assets/images/microscopy_alveoli_blood_1796639359996.jpg',
       title: 'Microvascular Sinusoidal Exchange Reference',
       modality: 'Capillary Exchange Reference',
       caption: 'Fenestrated hepatic sinusoids allow rapid plasma protein and nutrient processing.',
@@ -1209,7 +1209,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Pancreatic bicarbonate (HCO₃⁻) neutralizes acidic chyme entering the duodenum.',
     },
     diagnosticImage: {
-      src: '/src/assets/images/microscopy_alveoli_blood_1796639359996.jpg',
+      src: './src/assets/images/microscopy_alveoli_blood_1796639359996.jpg',
       title: 'Mucosal Capillary Absorption Reference',
       modality: 'Microvascular Reference',
       caption: 'Dense capillary beds inside intestinal villi absorb glucose and amino acids directly into portal blood.',
@@ -1281,7 +1281,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Type 1 diabetes results from autoimmune loss of β-cells; Type 2 involves cellular insulin resistance.',
     },
     diagnosticImage: {
-      src: '/src/assets/images/microscopy_alveoli_blood_1796639359996.jpg',
+      src: './src/assets/images/microscopy_alveoli_blood_1796639359996.jpg',
       title: 'Endocrine Capillary Secretion Reference',
       modality: 'Microvascular Reference',
       caption: 'Islet hormones diffuse directly into fenestrated capillaries for systemic distribution.',
@@ -1361,7 +1361,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Mean Arterial Pressure (MAP) ≥ 65 mmHg is required to maintain glomerular filtration.',
     },
     diagnosticImage: {
-      src: '/src/assets/images/microscopy_alveoli_blood_1796639359996.jpg',
+      src: './src/assets/images/microscopy_alveoli_blood_1796639359996.jpg',
       title: 'Erythrocytes & EPO Oxygen Response',
       modality: 'Hematologic Reference',
       caption: 'Renal peritubular cells sense hypoxia and release EPO to stimulate red marrow RBC production.',
@@ -1433,7 +1433,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Broken-down heme converts to bilirubin, conjugated by the liver into bile.',
     },
     diagnosticImage: {
-      src: '/src/assets/images/microscopy_alveoli_blood_1796639359996.jpg',
+      src: './src/assets/images/microscopy_alveoli_blood_1796639359996.jpg',
       title: 'Biconcave Erythrocytes Reference',
       modality: 'Scanning Electron Microscopy',
       caption: 'Rigid, aged RBCs fail to squeeze through splenic cords and are phagocytosed by macrophages.',
@@ -1509,7 +1509,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Use the BP & Vitals Lab tab to practice hearing Korotkoff Phase I and Phase V.',
     },
     diagnosticImage: {
-      src: '/src/assets/images/imaging_echocardiogram_1796639360743.jpg',
+      src: './src/assets/images/imaging_echocardiogram_1796639360743.jpg',
       title: 'Doppler Arterial Flow Velocity Principle',
       modality: 'Doppler Ultrasound Reference',
       caption: 'Turbulent vs. laminar blood flow dynamics underlie both Doppler shifts and Korotkoff sounds.',
@@ -1584,7 +1584,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Always assess rate, rhythm (regular vs. irregular), and strength (+2 normal).',
     },
     diagnosticImage: {
-      src: '/src/assets/images/imaging_echocardiogram_1796639360743.jpg',
+      src: './src/assets/images/imaging_echocardiogram_1796639360743.jpg',
       title: 'Ventricular Ejection & Pulse Wave',
       modality: 'Cardiac Ultrasound',
       caption: 'Left ventricular contraction generates the arterial pressure wave felt at radial and carotid sites.',
@@ -1659,7 +1659,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Each hemoglobin tetramer binds 4 O₂ molecules across ~270M Hb molecules per RBC.',
     },
     diagnosticImage: {
-      src: '/src/assets/images/imaging_chest_xray_1796639359040.jpg',
+      src: './src/assets/images/imaging_chest_xray_1796639359040.jpg',
       title: 'Thoracic Cage Chest Radiograph',
       modality: 'X-Ray Radiography',
       caption: 'Calcium-dense ribs, clavicles, and vertebral bodies absorb X-rays and appear bright white.',
@@ -1741,7 +1741,7 @@ export const ANATOMY_SYSTEMS: Record<OrganId, AnatomySystemInfo> = {
       note: 'Sustained sprints outpace O₂ delivery, accumulating lactic acid and lowering capillary pH.',
     },
     diagnosticImage: {
-      src: '/src/assets/images/microscopy_sarcomere_muscle_1796639361457.jpg',
+      src: './src/assets/images/microscopy_sarcomere_muscle_1796639361457.jpg',
       title: 'Myofibril & Sarcomere Ultrastructure',
       modality: 'Anatomical Micro-Section',
       caption: 'Shows repeating Z-disc sarcomeres, dense mitochondria for ATP synthesis, and A/I striations.',
@@ -1856,7 +1856,7 @@ export const IMAGING_PLATES: ImagingPlate[] = [
     title: 'Upper-Body & Torso Overview X-Ray',
     modality: 'X-Ray Overview',
     system: 'Axial Skeleton, Chest & Abdomen',
-    src: '/src/assets/images/imaging_fullbody_xray_1796640282105.jpg',
+    src: './src/assets/images/imaging_fullbody_xray_1796640282105.jpg',
     physicsNote:
       'Full-torso survey radiograph shows radiodensity hierarchy side-by-side: bright calcium bone (vertebrae, ribs, clavicles), gray soft tissue & heart, and dark radiolucent air in lungs and gastric fundus.',
     callouts: [
@@ -1873,7 +1873,7 @@ export const IMAGING_PLATES: ImagingPlate[] = [
     title: 'Posteroanterior (PA) Chest Radiograph',
     modality: 'X-Ray Radiography',
     system: 'Cardiopulmonary & Thoracic',
-    src: '/src/assets/images/imaging_chest_xray_1796639359040.jpg',
+    src: './src/assets/images/imaging_chest_xray_1796639359040.jpg',
     physicsNote:
       'X-ray photons pass easily through air-filled alveoli (radiolucent dark regions) but are absorbed by calcium-rich bone and fluid-dense myocardium (radiopaque white regions).',
     callouts: [
@@ -1889,7 +1889,7 @@ export const IMAGING_PLATES: ImagingPlate[] = [
     title: 'Lateral Skull & Cervical Spine X-Ray',
     modality: 'X-Ray Radiography',
     system: 'Cranium & Upper Cervical Spine',
-    src: '/src/assets/images/imaging_skull_xray_1796640281648.jpg',
+    src: './src/assets/images/imaging_skull_xray_1796640281648.jpg',
     physicsNote:
       'Lateral projection separates left-right overlapping bones from front-to-back, showing the cranial vault sutures, air-filled paranasal sinuses, jaw occlusion, and C1–C4 neck alignment.',
     callouts: [
@@ -1905,7 +1905,7 @@ export const IMAGING_PLATES: ImagingPlate[] = [
     title: 'Upper Arm, Elbow & Forearm X-Ray',
     modality: 'X-Ray Radiography',
     system: 'Appendicular Musculoskeletal',
-    src: '/src/assets/images/imaging_arm_elbow_xray_1796640281157.jpg',
+    src: './src/assets/images/imaging_arm_elbow_xray_1796640281157.jpg',
     physicsNote:
       'Long bones show thick, bright white cortical bone walls surrounding a darker medullary marrow cavity, with crisp joint spaces at the elbow articulation.',
     callouts: [
@@ -1921,7 +1921,7 @@ export const IMAGING_PLATES: ImagingPlate[] = [
     title: 'Abdominal KUB (Kidneys, Spine & Pelvis) X-Ray',
     modality: 'X-Ray Radiography',
     system: 'Renal, Lumbar & Pelvic Support',
-    src: '/src/assets/images/imaging_abdomen_xray_1796640281569.jpg',
+    src: './src/assets/images/imaging_abdomen_xray_1796640281569.jpg',
     physicsNote:
       'KUB (Kidneys–Ureters–Bladder) radiographs evaluate lumbar alignment, bowel gas distribution, and soft-tissue retroperitoneal outlines along the psoas margins.',
     callouts: [
@@ -1937,7 +1937,7 @@ export const IMAGING_PLATES: ImagingPlate[] = [
     title: 'Sagittal T1-Weighted Brain MRI',
     modality: 'Magnetic Resonance Imaging',
     system: 'Central Nervous System',
-    src: '/src/assets/images/imaging_brain_mri_1796639359310.jpg',
+    src: './src/assets/images/imaging_brain_mri_1796639359310.jpg',
     physicsNote:
       'MRI uses strong magnetic fields and radiofrequency pulses to align hydrogen protons in water and lipids—no ionizing radiation. On T1 scans, myelinated white matter appears bright while CSF appears dark.',
     callouts: [
@@ -1953,7 +1953,7 @@ export const IMAGING_PLATES: ImagingPlate[] = [
     title: 'Apical 4-Chamber Doppler Echocardiogram',
     modality: 'Color Doppler Ultrasound',
     system: 'Cardiovascular System',
-    src: '/src/assets/images/imaging_echocardiogram_1796639360743.jpg',
+    src: './src/assets/images/imaging_echocardiogram_1796639360743.jpg',
     physicsNote:
       'High-frequency sound waves bounce off myocardial walls, while the Doppler shift measures blood flow direction and speed: red indicates flow toward the transducer, blue indicates flow away.',
     callouts: [
@@ -1969,7 +1969,7 @@ export const IMAGING_PLATES: ImagingPlate[] = [
     title: 'Pulmonary Capillary & Erythrocytes',
     modality: 'Scanning Electron Microscopy',
     system: 'Respiratory / Hematologic Interface',
-    src: '/src/assets/images/microscopy_alveoli_blood_1796639359996.jpg',
+    src: './src/assets/images/microscopy_alveoli_blood_1796639359996.jpg',
     physicsNote:
       'Red blood cells (~7.5 µm diameter) squeeze single-file through ~6–8 µm pulmonary capillaries, maximizing contact across the ultra-thin respiratory membrane for rapid Fick’s Law gas diffusion.',
     callouts: [
@@ -1984,7 +1984,7 @@ export const IMAGING_PLATES: ImagingPlate[] = [
     title: 'Skeletal Muscle Fiber & Sarcomere',
     modality: 'Ultrastructure Cross-Section',
     system: 'Muscular System',
-    src: '/src/assets/images/microscopy_sarcomere_muscle_1796639361457.jpg',
+    src: './src/assets/images/microscopy_sarcomere_muscle_1796639361457.jpg',
     physicsNote:
       'Each multinucleated muscle fiber houses parallel cylindrical myofibrils packed with repeating sarcomeres—the functional contractile units bordered by Z-discs—surrounded by ATP-generating mitochondria.',
     callouts: [

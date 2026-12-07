@@ -233,7 +233,7 @@ export function InteractiveOrganDiagram({
 
     return (
       <PhotoAtlasFrame
-        src="/src/assets/images/atlas_brain_lateral_1796641443588.jpg"
+        src="./src/assets/images/atlas_brain_lateral_1796641443588.jpg"
         alt="3D lateral human brain atlas showing cerebral lobes, cerebellum, and brainstem"
         title={`3D Brain Atlas: ${organ.name}`}
         hint="Click lobe or deep region"
@@ -311,7 +311,7 @@ export function InteractiveOrganDiagram({
 
     return (
       <PhotoAtlasFrame
-        src="/src/assets/images/atlas_kidney_cutaway_1796641452334.jpg"
+        src="./src/assets/images/atlas_kidney_cutaway_1796641452334.jpg"
         alt="3D coronal cutaway of human kidneys showing renal cortex, medulla pyramids, vessels, and ureter"
         title="3D Renal Cutaway: Nephrons & Blood Links"
         hint="Click kidney structures"
@@ -360,7 +360,7 @@ export function InteractiveOrganDiagram({
 
     return (
       <PhotoAtlasFrame
-        src="/src/assets/images/atlas_heart_cutaway_1796641452378.jpg"
+        src="./src/assets/images/atlas_heart_cutaway_1796641452378.jpg"
         alt="3D anterior coronal cutaway of the human heart showing chambers, valves, aorta, and pulmonary trunk"
         title="3D Heart Cutaway: Double-Circuit Pump"
         hint="Click chambers & valves"
@@ -409,7 +409,7 @@ export function InteractiveOrganDiagram({
 
     return (
       <PhotoAtlasFrame
-        src="/src/assets/images/atlas_lungs_cutaway_1796641451844.jpg"
+        src="./src/assets/images/atlas_lungs_cutaway_1796641451844.jpg"
         alt="3D thoracic respiratory cutaway showing trachea, bronchioles, alveoli, and diaphragm"
         title="3D Respiratory Atlas: Airways & Alveoli"
         hint="Click airway parts"
@@ -477,7 +477,7 @@ export function InteractiveOrganDiagram({
 
     return (
       <PhotoAtlasFrame
-        src="/src/assets/images/atlas_digestive_portal_1796641451820.jpg"
+        src="./src/assets/images/atlas_digestive_portal_1796641451820.jpg"
         alt="3D upper digestive and metabolic atlas showing liver, gallbladder, portal vein, stomach, pancreas, and spleen"
         title="3D Metabolic & Portal Atlas"
         hint="Click organ or structure"
@@ -521,7 +521,7 @@ export function InteractiveOrganDiagram({
 
     return (
       <PhotoAtlasFrame
-        src="/src/assets/images/anatomy_skeleton_anterior_1796640118322.jpg"
+        src="./src/assets/images/anatomy_skeleton_anterior_1796640118322.jpg"
         alt="3D human skeleton axial ribcage, sternum, spine, and shoulder joints"
         title="3D Axial Skeleton & Red Marrow"
         hint="Click bone structures"
@@ -583,7 +583,7 @@ export function InteractiveOrganDiagram({
 
   return (
     <PhotoAtlasFrame
-      src="/src/assets/images/atlas_arm_bp_pulse_1796641452370.jpg"
+      src="./src/assets/images/atlas_arm_bp_pulse_1796641452370.jpg"
       alt="3D translucent human shoulder and arm showing deltoid muscle, humerus bone, brachial artery, blue BP cuff, and radial wrist pulse"
       title="3D Upper-Limb Vessels, BP Cuff & Muscle"
       hint="Click landmarks & pulse"
