@@ -1,0 +1,6 @@
+{
+  "name": "SomaLab — High School BioMed Explorer",
+  "description": "Interactive high school biomedical science platform featuring an anatomical body explorer, live physiological telemetry, respiratory and cardiac simulations, diagnostic imaging, and clinical case challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
